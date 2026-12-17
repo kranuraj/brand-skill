@@ -1,0 +1,5 @@
+/brand: a Claude Code skill that builds a brand identity the way a studio does, and checks it. Strategy against your real competitors, one idea, three directions, then the chosen one as real files: a symbol and wordmark in outlined SVG, an OKLCH colour system, licensed type, grain gradients and treated artwork, a voice, then a brand board and a brand guidelines PDF.
+Install: 1. Unzip this folder.  2. Open a terminal in it and type: claude  3. Type: hi  (Claude copies the skill to ~/.claude/skills/brand)
+Then open any folder, start claude, and type: /brand <your business and what it does>.  /brand check judges a brand you already have.  /brand apply puts a finished brand into your app.
+Requires: Claude Code, Node 18+, Chrome (or Edge, Brave, Chromium), and the network for fonts.
+Fonts come from Fontsource under their open licences. Outlining uses opentype.js and vector operations use Paper.js (both MIT, in scripts/vendor). Artwork comes from the Art Institute of Chicago open-access collection (CC0). The skill checks for obvious name collisions only: have a trademark search done before you print.
